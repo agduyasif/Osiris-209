@@ -673,7 +673,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "4e19488c5c574b36927d93ad4efb1302",
     "m_Title": "Multiply a Emission",
-    "m_Content": "ColorBase × Brillo va al Emission. El color se mantiene y solo cambia la intensidad. Valores mayores a 1 activan el Bloom del Global Volume, por eso el cristal parece emitir luz",
+    "m_Content": "ColorBase × Brillo va al Emission. El color se mantiene y solo cambia la intensidad. ColorBase es HDR: cuando el brillo pasa el Threshold del Bloom del Global Volume (0.8, Intensity 1) se genera el resplandor, por eso el cristal parece emitir luz",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -681,7 +681,7 @@
         "x": 1312.0,
         "y": 548.7999877929688,
         "width": 240.0,
-        "height": 110.4000244140625
+        "height": 165.0
     },
     "m_Group": {
         "m_Id": ""
