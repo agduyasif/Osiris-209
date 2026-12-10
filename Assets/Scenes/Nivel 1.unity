@@ -2188,6 +2188,7 @@ GameObject:
   - component: {fileID: 97127687}
   - component: {fileID: 97127686}
   - component: {fileID: 97127691}
+  - component: {fileID: 97127692}
   m_Layer: 0
   m_Name: Pared Rompible
   m_TagString: Untagged
@@ -2539,6 +2540,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 521d2b259d72fd0409d10f792e415868, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &97127692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97127684}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3f5c7e9b1d24f6a8c0e2b4d6f8a1c3e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rendererPared: {fileID: 3040139297810867478}
+  collidersPared:
+  - {fileID: 97127686}
+  duracionGrietas: 0.6
+  duracionDisolver: 1.2
+  disolverQueApagaCollider: 0.5
 --- !u!1 &100257374
 GameObject:
   m_ObjectHideFlags: 0
@@ -44268,7 +44287,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 10773eff8f1d245498d116fdb71ce5e7, type: 2}
+  - {fileID: 2100000, guid: b7d9f1a3c5e74b2d9f0a1c3e5b7d9f2a, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

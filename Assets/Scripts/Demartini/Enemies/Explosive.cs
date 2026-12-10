@@ -61,7 +61,7 @@ public class Explosive : MonoBehaviour
                 }
                 else if (item.TryGetComponent<Wall>(out var wall))
                 {
-                    wall.destroyWall();
+                    wall.romperPorBomba(transform.position);
                 }
             }
             if (time > expTime + 1) { pool.ReturnBomb(gameObject); }
