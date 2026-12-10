@@ -54,7 +54,7 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 0
     m_Colors:
-    - _ColorBase: {r: 0.32075468, g: 0.32075468, b: 0.32075468, a: 0}
+    - _Color: {r: 0.32075468, g: 0.32075468, b: 0.32075468, a: 0}
     - _ColorMusgo: {r: 0.17698926, g: 0.28301886, b: 0.07208965, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
