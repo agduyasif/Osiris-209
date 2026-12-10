@@ -9,6 +9,9 @@ public class VientoCiclico3D : MonoBehaviour
     private bool vientoPrendido = true;
     private ParticleSystem particulas;
 
+    // Cata (Efectos Nivel 1): solo lectura, para que la corriente visible (CorrienteViento) siga el ciclo real.
+    public bool VientoPrendido => vientoPrendido;
+
     void Start()
     {
         particulas = GetComponentInChildren<ParticleSystem>();
