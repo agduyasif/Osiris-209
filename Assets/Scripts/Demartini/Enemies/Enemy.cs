@@ -7,6 +7,11 @@ public class Enemy : MonoBehaviour
     [SerializeField] Transform spawnGranade;
     [SerializeField] float range = 10;
     [SerializeField] BombFactory factory;
+
+    // Cata (Efectos Nivel 1): solo lectura. 0 justo después de disparar, 1 cuando ya puede volver a disparar (timer = 8 s).
+    // Lo usa CargaTorreta para el brillo; no cambia el ritmo de disparo.
+    public float ProgresoCarga => Mathf.Clamp01(timer / 8f);
+
     private void Update()
     {
         timer += Time.deltaTime;
