@@ -33,7 +33,9 @@ public class SistemaMira : MonoBehaviour
         {
             AimPoint = hit.point;
             Renderer rend = hit.collider.GetComponent<Renderer>();
-            if (rend != null) 
+            // Solo lee el color si el material tiene color principal (_Color o una propiedad marcada como Main Color);
+            // si no, Material.color tira un error en consola cada frame (por ejemplo con el shader Rock).
+            if (rend != null && TieneColorPrincipal(rend.sharedMaterial))
             {
                 AimColor = rend.sharedMaterial.color;
             }
@@ -77,5 +79,17 @@ public class SistemaMira : MonoBehaviour
             nothing.enabled = true;
             CanGrapple.enabled = false;
         }
+    }
+
+    // Material.color devuelve _Color o la propiedad marcada como Main Color del shader.
+    static bool TieneColorPrincipal(Material mat)
+    {
+        if (mat == null) return false;
+        if (mat.HasProperty("_Color")) return true;
+        Shader shader = mat.shader;
+        for (int i = 0; i < shader.GetPropertyCount(); i++)
+            if ((shader.GetPropertyFlags(i) & UnityEngine.Rendering.ShaderPropertyFlags.MainColor) != 0)
+                return true;
+        return false;
     }
 }
