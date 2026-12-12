@@ -2189,6 +2189,7 @@ GameObject:
   - component: {fileID: 97127686}
   - component: {fileID: 97127691}
   - component: {fileID: 97127692}
+  - component: {fileID: 97127693}
   m_Layer: 0
   m_Name: Pared Rompible
   m_TagString: Untagged
@@ -2540,6 +2541,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 521d2b259d72fd0409d10f792e415868, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &97127693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97127684}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8e2c4a6d0f34b5c9e1a3c5e7a9b1d3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  materialOnda: {fileID: 2100000, guid: c9f3d5b7e1a44c6d8f0b2d4f6a8c0e2b, type: 2}
+  duracion: 0.8
+  radioFinal: 1.2
 --- !u!114 &97127692
 MonoBehaviour:
   m_ObjectHideFlags: 0
