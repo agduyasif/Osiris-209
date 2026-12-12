@@ -2571,6 +2571,8 @@ MonoBehaviour:
   rendererPared: {fileID: 3040139297810867478}
   collidersPared:
   - {fileID: 97127686}
+  vfxExplosion: {fileID: 7731000033}
+  ondaChoque: {fileID: 97127693}
   duracionGrietas: 0.6
   duracionDisolver: 1.2
   disolverQueApagaCollider: 0.5

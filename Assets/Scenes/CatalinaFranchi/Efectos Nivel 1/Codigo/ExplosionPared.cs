@@ -1,18 +1,24 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.VFX;
 
 // Efecto complejo "Explosión de la pared" (Catalina Franchi - Efectos Nivel 1).
 // Secuencia cuando una bomba explota al lado de la pared:
 //   1) Grietas: Daño sube de 0 a 1 (SH_Pared_Destructible).
-//   2) Disolución: Disolver sube de 0 a 1; a la mitad se apaga el collider y se abre el camino.
-//   3) Al terminar, la pared se destruye igual que antes (Wall.destroyWall).
+//   2) Explosión: en el punto del impacto se dispara VFX_ExplosionPared (ráfaga de escombros)
+//      y OndaChoque.Lanzar (anillo de distorsión en pantalla); al mismo tiempo empieza la disolución.
+//   3) Disolución: Disolver sube de 0 a 1; a la mitad se apaga el collider y se abre el camino.
+//   4) Al terminar, la pared se destruye igual que antes (Wall.destroyWall).
 // Los valores se cambian con un MaterialPropertyBlock: el material (asset) nunca se modifica,
 // así que al morir/recargar la escena la pared vuelve sola a Daño = 0 y Disolver = 0.
+// El objeto del VFX es hermano de la pared (hijo de Paredes), no hijo: así sigue vivo cuando la pared se destruye.
 public class ExplosionPared : MonoBehaviour
 {
     [Header("Referencias")]
     [SerializeField] Renderer rendererPared;      // malla visible (broken_wall/default)
     [SerializeField] Collider[] collidersPared;   // colliders que bloquean el paso
+    [SerializeField] VisualEffect vfxExplosion;   // VFX_ExplosionPared (hijo de Paredes)
+    [SerializeField] OndaChoque ondaChoque;       // post proceso SH_PP_OndaChoque
 
     [Header("Tiempos (segundos)")]
     [SerializeField] float duracionGrietas = 0.6f;
@@ -61,7 +67,15 @@ public class ExplosionPared : MonoBehaviour
         }
         AplicarValores(1f, 0f);
 
-        // 2) Disolución
+        // 2) Explosión: escombros en el punto del impacto + onda de choque en pantalla
+        if (vfxExplosion != null)
+        {
+            vfxExplosion.transform.position = puntoImpacto;
+            vfxExplosion.SendEvent("OnPlay");
+        }
+        if (ondaChoque != null) ondaChoque.Lanzar(puntoImpacto);
+
+        // 3) Disolución
         bool colliderApagado = false;
         for (float t = 0f; t < duracionDisolver; t += Time.deltaTime)
         {
@@ -76,7 +90,7 @@ public class ExplosionPared : MonoBehaviour
         }
         ApagarColliders();
 
-        // 3) Fin: mismo resultado que el juego original
+        // 4) Fin: mismo resultado que el juego original
         Destroy(gameObject);
     }
 
