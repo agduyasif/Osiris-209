@@ -19,7 +19,7 @@ MonoBehaviour:
       x: 263
       y: 295
       width: 950
-      height: 2220
+      height: 2470
     contents:
     - model: {fileID: 8926484042661614700}
       id: 0
@@ -39,8 +39,8 @@ MonoBehaviour:
       serializedVersion: 2
       x: 760
       y: 354
-      width: 420
-      height: 170
+      width: 440
+      height: 240
     contents: 'Una sola ráfaga: Burst de 100, Loop Count 1, Loop Duration 1 s. No tiene evento inicial, así que no arranca con Play: la dispara ExplosionPared con SendEvent("OnPlay") cuando la bomba rompe la pared.'
     theme: Classic
     textSize: Medium
@@ -49,8 +49,8 @@ MonoBehaviour:
       serializedVersion: 2
       x: 760
       y: 800
-      width: 420
-      height: 230
+      width: 440
+      height: 300
     contents: 'Capacity 100. Bounds Manual de 50x50x50 para que no se corte al salir de cámara. Vida 1 a 2.5 s, tamaño 0.3 a 0.9. Nacen en una esfera de radio 1 y salen a 4-10 m/s; Direction Blend 0.25 las inclina hacia (0, 1, 0), o sea hacia arriba.'
     theme: Classic
     textSize: Medium
@@ -59,8 +59,8 @@ MonoBehaviour:
       serializedVersion: 2
       x: 760
       y: 1535
-      width: 420
-      height: 200
+      width: 440
+      height: 220
     contents: 'Gravity -9.81 hace caer los escombros, Drag 1.2 los frena en el aire y Turbulence (intensidad 0.8, frecuencia 1.5) les da remolinos de polvo.'
     theme: Classic
     textSize: Medium
@@ -68,9 +68,9 @@ MonoBehaviour:
     position:
       serializedVersion: 2
       x: 760
-      y: 1885
-      width: 420
-      height: 220
+      y: 2135
+      width: 440
+      height: 240
     contents: 'Quad URP con blending Alpha. Color: naranja -> marrón (0.25) -> gris oscuro (0.6). Alpha: 1 -> 0.8 (a la mitad) -> 0. Tamaño: 0.6 -> 1 (a 0.2) -> 0.35 del tamaño inicial.'
     theme: Classic
     textSize: Medium
@@ -80,7 +80,7 @@ MonoBehaviour:
     x: 263
     y: 295
     width: 475
-    height: 2220
+    height: 2470
 --- !u!114 &114350483966674976
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -572,7 +572,7 @@ MonoBehaviour:
   - {fileID: 8926484042661614779}
   - {fileID: 8926484042661614952}
   - {fileID: 8926484042661614792}
-  m_UIPosition: {x: 289, y: 1885}
+  m_UIPosition: {x: 289, y: 2135}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots:

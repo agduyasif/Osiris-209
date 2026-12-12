@@ -329,7 +329,7 @@
     ],
     "m_VertexContext": {
         "m_Position": {
-            "x": 800.0,
+            "x": 900.0,
             "y": -480.0
         },
         "m_Blocks": [
@@ -346,7 +346,7 @@
     },
     "m_FragmentContext": {
         "m_Position": {
-            "x": 800.0,
+            "x": 900.0,
             "y": -230.0
         },
         "m_Blocks": [
@@ -2290,15 +2290,15 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "50f51c36fa8b4ceab1c7c06b61634ceb",
     "m_Title": "Emisi\u00f3n",
-    "m_Content": "M\u00e1scara x Carga x ColorCalor (HDR). Por multiplicar tambi\u00e9n por Carga, el brillo crece mientras carga y se apaga de golpe al disparar (Carga vuelve a 0).",
+    "m_Content": "M\u00e1scara x Carga x ColorCalor x ColorBase. Por multiplicar por Carga, el brillo crece mientras carga y se apaga de golpe al disparar (Carga vuelve a 0). El \u00faltimo Multiply por ColorBase hace que cada pieza brille en su propio color (los brazos rojos en rojo) y no tape todo de naranja.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
         "x": 160.0,
         "y": 834.0,
-        "width": 440.0,
-        "height": 110.0
+        "width": 560.0,
+        "height": 140.0
     },
     "m_Group": {
         "m_Id": ""
