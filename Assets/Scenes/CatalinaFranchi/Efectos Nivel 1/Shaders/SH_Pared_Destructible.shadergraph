@@ -791,8 +791,8 @@
     ],
     "m_VertexContext": {
         "m_Position": {
-            "x": 0.0,
-            "y": 0.0
+            "x": 1160.0,
+            "y": -1420.0
         },
         "m_Blocks": [
             {
@@ -808,8 +808,8 @@
     },
     "m_FragmentContext": {
         "m_Position": {
-            "x": 0.0,
-            "y": 300.0
+            "x": 1160.0,
+            "y": -1170.0
         },
         "m_Blocks": [
             {
@@ -951,7 +951,7 @@
         "b": 0.5754717,
         "a": 1.0
     },
-    "isMainColor": false,
+    "isMainColor": true,
     "m_ColorMode": 0
 }
 
@@ -1790,7 +1790,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1500.0,
-            "y": -420.0,
+            "y": 299.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1959,8 +1959,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1250.0,
-            "y": -460.0,
+            "x": -1140.0,
+            "y": 259.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2040,8 +2040,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1000.0,
-            "y": -560.0,
+            "x": -720.0,
+            "y": 149.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2101,8 +2101,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1000.0,
-            "y": -500.0,
+            "x": -720.0,
+            "y": 219.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2233,8 +2233,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -700.0,
-            "y": -540.0,
+            "x": 0.0,
+            "y": 169.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2332,8 +2332,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -700.0,
-            "y": -300.0,
+            "x": 0.0,
+            "y": 526.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2399,7 +2399,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1500.0,
-            "y": -1000.0,
+            "y": -743.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2507,7 +2507,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1500.0,
-            "y": -900.0,
+            "y": -408.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2621,8 +2621,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1250.0,
-            "y": -980.0,
+            "x": -1140.0,
+            "y": -723.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2710,8 +2710,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1050.0,
-            "y": -980.0,
+            "x": -720.0,
+            "y": -534.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2892,7 +2892,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1250.0,
+            "x": -1140.0,
             "y": -1250.0,
             "width": 0.0,
             "height": 0.0
@@ -3029,7 +3029,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1050.0,
+            "x": -720.0,
             "y": -1250.0,
             "width": 0.0,
             "height": 0.0
@@ -3119,7 +3119,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -850.0,
+            "x": -360.0,
             "y": -1250.0,
             "width": 0.0,
             "height": 0.0
@@ -3209,8 +3209,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1050.0,
-            "y": -1150.0,
+            "x": -720.0,
+            "y": -893.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -3395,8 +3395,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -850.0,
-            "y": -1050.0,
+            "x": -360.0,
+            "y": -793.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -3582,8 +3582,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -650.0,
-            "y": -1100.0,
+            "x": 0.0,
+            "y": -843.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -3650,7 +3650,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -650.0,
+            "x": 0.0,
             "y": -1200.0,
             "width": 0.0,
             "height": 0.0
@@ -3830,8 +3830,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -450.0,
-            "y": -1150.0,
+            "x": 390.0,
+            "y": -893.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -3969,8 +3969,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -250.0,
-            "y": -700.0,
+            "x": 750.0,
+            "y": 9.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -4039,7 +4039,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1500.0,
-            "y": 40.0,
+            "y": 946.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -4091,7 +4091,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1500.0,
-            "y": 260.0,
+            "y": 1281.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -4142,7 +4142,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1500.0,
-            "y": 320.0,
+            "y": 1395.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -4243,8 +4243,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1150.0,
-            "y": 60.0,
+            "x": -1140.0,
+            "y": 966.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -4442,8 +4442,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1150.0,
-            "y": 380.0,
+            "x": -1140.0,
+            "y": 1455.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -4537,8 +4537,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -900.0,
-            "y": 360.0,
+            "x": -360.0,
+            "y": 1435.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -4594,8 +4594,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -900.0,
-            "y": 620.0,
+            "x": -360.0,
+            "y": 1888.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -4645,8 +4645,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -900.0,
-            "y": 720.0,
+            "x": -360.0,
+            "y": 1988.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -4753,8 +4753,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -650.0,
-            "y": 700.0,
+            "x": 0.0,
+            "y": 1968.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -4940,8 +4940,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -430.0,
-            "y": 640.0,
+            "x": 390.0,
+            "y": 1908.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -5055,8 +5055,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -220.0,
-            "y": 460.0,
+            "x": 750.0,
+            "y": 1535.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -5166,8 +5166,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -650.0,
-            "y": 120.0,
+            "x": 0.0,
+            "y": 1026.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -5257,8 +5257,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -450.0,
-            "y": 120.0,
+            "x": 390.0,
+            "y": 1026.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -5320,8 +5320,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -450.0,
-            "y": 260.0,
+            "x": 390.0,
+            "y": 1335.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -5500,8 +5500,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -250.0,
-            "y": 120.0,
+            "x": 750.0,
+            "y": 1026.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -5536,13 +5536,13 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "ad4f6f29545440cda45b517364c95a7f",
     "m_Title": "Color de roca",
-    "m_Content": "Mismo aspecto que la pared original: la textura de roca proyectada en triplanar (espacio mundo, no depende de los UV del modelo) mezcla ColorOscuro y ColorBase con un Lerp.\nNormal From Height usa la misma textura como relieve (fuerza 0.02).",
+    "m_Content": "Triplanar en espacio mundo: proyecta la textura desde los 3 ejes y no depende de los UV del modelo. Normal From Height (fuerza 0.02) usa la misma textura como relieve.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
         "x": -1550.0,
-        "y": -760.0,
+        "y": -51.0,
         "width": 600.0,
         "height": 140.0
     },
@@ -5556,7 +5556,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "b13a16f2ed414ac1a0b8171d90dcd5f9",
     "m_Title": "Musgo (como el original)",
-    "m_Content": "Dot(Normal, (0,1,0)) mide cu\u00e1nto mira la cara hacia arriba (producto escalar). Remap de la altura en el mundo (0 a 6 m) a 0-1.\nColorMusgo x ruido x (arriba x altura) se mezcla con la roca seg\u00fan la altura.",
+    "m_Content": "Dot(Normal, (0, 1, 0)) mide cu\u00e1nto mira la cara hacia arriba. La altura en el mundo (0 a 6 m) se pasa a 0-1. Musgo = ColorMusgo x ruido (escala 500) x arriba x altura.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -5576,13 +5576,13 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "8fb5270c01d545e89eed69fa0ba1ad4f",
     "m_Title": "Grietas",
-    "m_Content": "Subgraph SG_Grietas. UV = Position en espacio Objeto (al entrar en un Vector2 se usan X e Y, la cara grande de la pared).\nCon Da\u00f1o = 0 no hay grietas; al subir a 1 aparecen l\u00edneas que brillan.",
+    "m_Content": "Subgraph SG_Grietas con Position en espacio Objeto: X e Y son la cara grande de la pared, y las grietas acompa\u00f1an a la pared si se mueve.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
         "x": -1550.0,
-        "y": -140.0,
+        "y": 766.0,
         "width": 520.0,
         "height": 130.0
     },
@@ -5596,13 +5596,13 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "2078cb82be634c63a37dec57d8f1f166",
     "m_Title": "Disoluci\u00f3n",
-    "m_Content": "Otro Gradient Noise (escala x 2.3 para que no coincida con las grietas) va al Alpha.\nURP descarta el p\u00edxel si Alpha < Alpha Clip Threshold (= Disolver). Al subir Disolver de 0 a 1, la pared desaparece en manchas.",
+    "m_Content": "Otro Gradient Noise (escala x 2.3, para que no coincida con las grietas) va al Alpha, y Disolver al Alpha Clip Threshold. Al subir Disolver de 0 a 1 la pared se corta en manchas.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
-        "x": -1150.0,
-        "y": 520.0,
+        "x": -1040.0,
+        "y": 1788.0,
         "width": 460.0,
         "height": 140.0
     },
@@ -5616,13 +5616,13 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "9218c0382dc44bb4ba69b2fcf3b3cdbf",
     "m_Title": "Borde brillante",
-    "m_Content": "Step(Edge = ruido, In = Disolver x (1 + AnchoBorde)) vale 1 en la franja de p\u00edxeles que todav\u00eda no se cortaron pero est\u00e1n cerca del umbral.\nCon Disolver = 0, la franja no existe.",
+    "m_Content": "Step(Edge = ruido, In = Disolver x (1 + AnchoBorde)) marca la franja que todav\u00eda no se cort\u00f3 pero est\u00e1 cerca del umbral. Con Disolver = 0 no hay franja.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
-        "x": -650.0,
-        "y": 860.0,
+        "x": 50.0,
+        "y": 2301.0,
         "width": 520.0,
         "height": 120.0
     },
@@ -5636,13 +5636,13 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "bb5b6e5ae1e44bbc9fab3deee61a3d1c",
     "m_Title": "Emisi\u00f3n",
-    "m_Content": "Grietas + borde, limitado a 0-1 con Saturate y multiplicado por ColorGrieta (HDR): es el brillo naranja que se ve de noche.",
+    "m_Content": "(Grietas + borde) con Saturate, x ColorGrieta (HDR 4 / 1.3 / 0.25): es el brillo naranja que se ve de noche.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
-        "x": -650.0,
-        "y": -20.0,
+        "x": 50.0,
+        "y": 886.0,
         "width": 460.0,
         "height": 110.0
     },

@@ -34,6 +34,9 @@
     ],
     "m_Nodes": [
         {
+            "m_Id": "63b2db165eb3422e9c020b41a943fd95"
+        },
+        {
             "m_Id": "20135cbcfbf845a38ea989eef53f4a5c"
         },
         {
@@ -113,6 +116,34 @@
         }
     ],
     "m_Edges": [
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "296a772339094163a8d15e16b49960b8"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "63b2db165eb3422e9c020b41a943fd95"
+                },
+                "m_SlotId": 1
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "63b2db165eb3422e9c020b41a943fd95"
+                },
+                "m_SlotId": 2
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "d673dc4f29294f718cff980a53f137b0"
+                },
+                "m_SlotId": 0
+            }
+        },
         {
             "m_OutputSlot": {
                 "m_Node": {
@@ -290,7 +321,7 @@
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "d673dc4f29294f718cff980a53f137b0"
+                    "m_Id": "63b2db165eb3422e9c020b41a943fd95"
                 },
                 "m_SlotId": 0
             }
@@ -298,8 +329,8 @@
     ],
     "m_VertexContext": {
         "m_Position": {
-            "x": 0.0,
-            "y": 0.0
+            "x": 900.0,
+            "y": -480.0
         },
         "m_Blocks": [
             {
@@ -315,8 +346,8 @@
     },
     "m_FragmentContext": {
         "m_Position": {
-            "x": 0.0,
-            "y": 300.0
+            "x": 900.0,
+            "y": -230.0
         },
         "m_Blocks": [
             {
@@ -416,7 +447,7 @@
         "b": 0.4887,
         "a": 1.0
     },
-    "isMainColor": false,
+    "isMainColor": true,
     "m_ColorMode": 0
 }
 
@@ -497,9 +528,9 @@
     "hlslDeclarationOverride": 0,
     "m_Hidden": false,
     "m_Value": {
-        "r": 2.0,
-        "g": 0.45,
-        "b": 0.05,
+        "r": 0.6,
+        "g": 0.135,
+        "b": 0.015,
         "a": 1.0
     },
     "isMainColor": false,
@@ -1134,7 +1165,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -300.0,
+            "x": 200.0,
             "y": -300.0,
             "width": 0.0,
             "height": 0.0
@@ -1185,7 +1216,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -300.0,
+            "x": 200.0,
             "y": -200.0,
             "width": 0.0,
             "height": 0.0
@@ -1365,7 +1396,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1080.0,
+            "x": -940.0,
             "y": 0.0,
             "width": 0.0,
             "height": 0.0
@@ -1427,8 +1458,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1080.0,
-            "y": 160.0,
+            "x": -940.0,
+            "y": 381.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1478,8 +1509,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1080.0,
-            "y": 220.0,
+            "x": -940.0,
+            "y": 451.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1529,8 +1560,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1080.0,
-            "y": 280.0,
+            "x": -940.0,
+            "y": 521.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1580,8 +1611,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1080.0,
-            "y": 340.0,
+            "x": -940.0,
+            "y": 754.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1706,7 +1737,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -820.0,
+            "x": -580.0,
             "y": 120.0,
             "width": 0.0,
             "height": 0.0
@@ -1915,8 +1946,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -540.0,
-            "y": 160.0,
+            "x": -160.0,
+            "y": 381.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1983,8 +2014,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -540.0,
-            "y": 300.0,
+            "x": -160.0,
+            "y": 714.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2163,8 +2194,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -320.0,
-            "y": 200.0,
+            "x": 200.0,
+            "y": 421.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2199,12 +2230,12 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "4d68234603714c43bea03b46e36f38f5",
     "m_Title": "Aspecto original",
-    "m_Content": "ColorBase y Suavidad copian los materiales que tra\u00eda el modelo Rail Canon (cada pieza tiene su material con su color). Metallic 0, sin texturas.",
+    "m_Content": "ColorBase y Suavidad copian los materiales originales del Rail Canon (un material por pieza). Metallic 0, sin texturas.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
-        "x": -360.0,
+        "x": 160.0,
         "y": -480.0,
         "width": 420.0,
         "height": 110.0
@@ -2219,7 +2250,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "f6e1844873ba4402bb0f2f136ffe6dbd",
     "m_Title": "Altura del objeto",
-    "m_Content": "Position en espacio Object -> Split -> G = altura (Y) del v\u00e9rtice dentro del modelo. Al ser espacio del objeto, el efecto sigue a la torreta aunque gire para apuntar.\nAlturaMin y AlturaMax los pone el script CargaTorreta con los bounds de las mallas.",
+    "m_Content": "Position en espacio Objeto, canal G: la altura del v\u00e9rtice dentro del modelo. Por ser espacio Objeto, el efecto sigue a la torreta cuando gira. AlturaMin y AlturaMax los calcula CargaTorreta con los bounds de las mallas.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -2239,13 +2270,13 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "6de72592edcb4bf1a2d05ad17c43376e",
     "m_Title": "Subgraph SG_AlturaCarga",
-    "m_Content": "Inverse Lerp + Smoothstep: el calor sube desde la base hacia la punta a medida que Carga va de 0 a 1. No usa Time ni Sine: lo mueve solo la Carga que manda el script.",
+    "m_Content": "El calor sube de la base a la punta cuando Carga va de 0 a 1. No usa Time: lo mueve solo la Carga que manda el script (timer de la torreta / 8 s).",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
-        "x": -860.0,
-        "y": 460.0,
+        "x": -620.0,
+        "y": 874.0,
         "width": 520.0,
         "height": 110.0
     },
@@ -2259,15 +2290,15 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "50f51c36fa8b4ceab1c7c06b61634ceb",
     "m_Title": "Emisi\u00f3n",
-    "m_Content": "M\u00e1scara x Carga x ColorCalor (HDR). Multiplicar tambi\u00e9n por Carga hace que el brillo crezca mientras sube, y al disparar (Carga = 0) se apaga de golpe.",
+    "m_Content": "M\u00e1scara x Carga x ColorCalor x ColorBase. Por multiplicar por Carga, el brillo crece mientras carga y se apaga de golpe al disparar (Carga vuelve a 0). El \u00faltimo Multiply por ColorBase hace que cada pieza brille en su propio color (los brazos rojos en rojo) y no tape todo de naranja.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
-        "x": -360.0,
-        "y": 420.0,
-        "width": 440.0,
-        "height": 110.0
+        "x": 160.0,
+        "y": 834.0,
+        "width": 560.0,
+        "height": 140.0
     },
     "m_Group": {
         "m_Id": ""
@@ -2307,5 +2338,192 @@
     "m_SupportsLODCrossFade": false,
     "m_CustomEditorGUI": "",
     "m_SupportVFX": false
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.DynamicValueMaterialSlot",
+    "m_ObjectId": "3d1e0247f3e2468cb7757f5e61886c38",
+    "m_Id": 0,
+    "m_DisplayName": "A",
+    "m_SlotType": 0,
+    "m_Hidden": false,
+    "m_ShaderOutputName": "A",
+    "m_StageCapability": 3,
+    "m_Value": {
+        "e00": 0.0,
+        "e01": 0.0,
+        "e02": 0.0,
+        "e03": 0.0,
+        "e10": 0.0,
+        "e11": 0.0,
+        "e12": 0.0,
+        "e13": 0.0,
+        "e20": 0.0,
+        "e21": 0.0,
+        "e22": 0.0,
+        "e23": 0.0,
+        "e30": 0.0,
+        "e31": 0.0,
+        "e32": 0.0,
+        "e33": 0.0
+    },
+    "m_DefaultValue": {
+        "e00": 1.0,
+        "e01": 0.0,
+        "e02": 0.0,
+        "e03": 0.0,
+        "e10": 0.0,
+        "e11": 1.0,
+        "e12": 0.0,
+        "e13": 0.0,
+        "e20": 0.0,
+        "e21": 0.0,
+        "e22": 1.0,
+        "e23": 0.0,
+        "e30": 0.0,
+        "e31": 0.0,
+        "e32": 0.0,
+        "e33": 1.0
+    }
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.DynamicValueMaterialSlot",
+    "m_ObjectId": "1362941360cb4292b32925289ce7fe3b",
+    "m_Id": 1,
+    "m_DisplayName": "B",
+    "m_SlotType": 0,
+    "m_Hidden": false,
+    "m_ShaderOutputName": "B",
+    "m_StageCapability": 3,
+    "m_Value": {
+        "e00": 0.0,
+        "e01": 0.0,
+        "e02": 0.0,
+        "e03": 0.0,
+        "e10": 0.0,
+        "e11": 0.0,
+        "e12": 0.0,
+        "e13": 0.0,
+        "e20": 0.0,
+        "e21": 0.0,
+        "e22": 0.0,
+        "e23": 0.0,
+        "e30": 0.0,
+        "e31": 0.0,
+        "e32": 0.0,
+        "e33": 0.0
+    },
+    "m_DefaultValue": {
+        "e00": 1.0,
+        "e01": 0.0,
+        "e02": 0.0,
+        "e03": 0.0,
+        "e10": 0.0,
+        "e11": 1.0,
+        "e12": 0.0,
+        "e13": 0.0,
+        "e20": 0.0,
+        "e21": 0.0,
+        "e22": 1.0,
+        "e23": 0.0,
+        "e30": 0.0,
+        "e31": 0.0,
+        "e32": 0.0,
+        "e33": 1.0
+    }
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.DynamicValueMaterialSlot",
+    "m_ObjectId": "94ebc7dfa9be414bb4e9c69d83e31242",
+    "m_Id": 2,
+    "m_DisplayName": "Out",
+    "m_SlotType": 1,
+    "m_Hidden": false,
+    "m_ShaderOutputName": "Out",
+    "m_StageCapability": 3,
+    "m_Value": {
+        "e00": 0.0,
+        "e01": 0.0,
+        "e02": 0.0,
+        "e03": 0.0,
+        "e10": 0.0,
+        "e11": 0.0,
+        "e12": 0.0,
+        "e13": 0.0,
+        "e20": 0.0,
+        "e21": 0.0,
+        "e22": 0.0,
+        "e23": 0.0,
+        "e30": 0.0,
+        "e31": 0.0,
+        "e32": 0.0,
+        "e33": 0.0
+    },
+    "m_DefaultValue": {
+        "e00": 1.0,
+        "e01": 0.0,
+        "e02": 0.0,
+        "e03": 0.0,
+        "e10": 0.0,
+        "e11": 1.0,
+        "e12": 0.0,
+        "e13": 0.0,
+        "e20": 0.0,
+        "e21": 0.0,
+        "e22": 1.0,
+        "e23": 0.0,
+        "e30": 0.0,
+        "e31": 0.0,
+        "e32": 0.0,
+        "e33": 1.0
+    }
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.MultiplyNode",
+    "m_ObjectId": "63b2db165eb3422e9c020b41a943fd95",
+    "m_Group": {
+        "m_Id": ""
+    },
+    "m_Name": "Multiply",
+    "m_DrawState": {
+        "m_Expanded": true,
+        "m_Position": {
+            "serializedVersion": "2",
+            "x": 450.0,
+            "y": 421.0,
+            "width": 0.0,
+            "height": 0.0
+        }
+    },
+    "m_Slots": [
+        {
+            "m_Id": "3d1e0247f3e2468cb7757f5e61886c38"
+        },
+        {
+            "m_Id": "1362941360cb4292b32925289ce7fe3b"
+        },
+        {
+            "m_Id": "94ebc7dfa9be414bb4e9c69d83e31242"
+        }
+    ],
+    "synonyms": [
+        "multiplication",
+        "times",
+        "x"
+    ],
+    "m_Precision": 0,
+    "m_PreviewExpanded": true,
+    "m_DismissedVersion": 0,
+    "m_PreviewMode": 0,
+    "m_CustomColors": {
+        "m_SerializableColors": []
+    }
 }
 

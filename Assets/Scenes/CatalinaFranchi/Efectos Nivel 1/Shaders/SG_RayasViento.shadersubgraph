@@ -259,15 +259,15 @@
     ],
     "m_VertexContext": {
         "m_Position": {
-            "x": 0.0,
-            "y": 0.0
+            "x": 1480.0,
+            "y": -260.0
         },
         "m_Blocks": []
     },
     "m_FragmentContext": {
         "m_Position": {
-            "x": 0.0,
-            "y": 300.0
+            "x": 1480.0,
+            "y": -10.0
         },
         "m_Blocks": []
     },
@@ -454,7 +454,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1250.0,
+            "x": -1090.0,
             "y": -60.0,
             "width": 0.0,
             "height": 0.0
@@ -511,8 +511,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1250.0,
-            "y": 0.0,
+            "x": -1090.0,
+            "y": 10.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -563,7 +563,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1450.0,
-            "y": 160.0,
+            "y": 170.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -674,7 +674,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1450.0,
-            "y": 240.0,
+            "y": 250.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -862,8 +862,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1250.0,
-            "y": 180.0,
+            "x": -1090.0,
+            "y": 190.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1034,8 +1034,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1050.0,
-            "y": 180.0,
+            "x": -730.0,
+            "y": 190.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1172,8 +1172,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -850.0,
-            "y": 0.0,
+            "x": -370.0,
+            "y": 10.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1269,8 +1269,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -600.0,
-            "y": 0.0,
+            "x": -10.0,
+            "y": 10.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1326,8 +1326,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -850.0,
-            "y": 300.0,
+            "x": -370.0,
+            "y": 367.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1410,8 +1410,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -600.0,
-            "y": 300.0,
+            "x": -10.0,
+            "y": 369.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1522,8 +1522,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -400.0,
-            "y": 360.0,
+            "x": 350.0,
+            "y": 429.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1661,8 +1661,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -200.0,
-            "y": 100.0,
+            "x": 710.0,
+            "y": 110.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1720,8 +1720,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 50.0,
-            "y": 100.0,
+            "x": 1070.0,
+            "y": 110.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1747,7 +1747,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "f3fc48f5e9a8401caedcdb504538503f",
     "m_Title": "Movimiento",
-    "m_Content": "Offset = (Time x Velocidad, 0). Tiling And Offset hace UV x Estiramiento + Offset.\nComo el offset crece en X, el dibujo se corre hacia X negativo: en el shader X = Z del mundo, as\u00ed que las rayas viajan hacia -Z, igual que la fuerza del viento (0, 0, -20).",
+    "m_Content": "Offset = (Time x Velocidad, 0). El dibujo se corre hacia X negativo, que en el shader es -Z del mundo: el mismo sentido que la fuerza del viento (0, 0, -20).",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -1767,12 +1767,12 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "772050216ddc4ad0be887b72a35b4203",
     "m_Title": "Rayas",
-    "m_Content": "Estiramiento (por ejemplo 0.04, 0.25): el ruido se estira mucho en la direcci\u00f3n del viento y poco en la otra, entonces las manchas se vuelven rayas largas.\nSmoothstep(1 - Densidad, 1 - Densidad + 0.15) deja solo las partes altas del ruido: m\u00e1s Densidad = m\u00e1s rayas.",
+    "m_Content": "Estiramiento (por ejemplo 0.04, 0.25) estira el ruido en la direcci\u00f3n del viento y las manchas quedan como rayas largas. Smoothstep(1 - Densidad, 1 - Densidad + 0.15) deja solo los picos: m\u00e1s Densidad, m\u00e1s rayas.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
-        "x": -850.0,
+        "x": -370.0,
         "y": -260.0,
         "width": 560.0,
         "height": 140.0

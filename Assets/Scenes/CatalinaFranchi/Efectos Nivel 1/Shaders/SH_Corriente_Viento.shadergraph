@@ -571,8 +571,8 @@
     ],
     "m_VertexContext": {
         "m_Position": {
-            "x": 0.0,
-            "y": 0.0
+            "x": 1810.0,
+            "y": -400.0
         },
         "m_Blocks": [
             {
@@ -588,8 +588,8 @@
     },
     "m_FragmentContext": {
         "m_Position": {
-            "x": 0.0,
-            "y": 300.0
+            "x": 1810.0,
+            "y": -150.0
         },
         "m_Blocks": [
             {
@@ -668,7 +668,7 @@
         "b": 1.0,
         "a": 1.0
     },
-    "isMainColor": false,
+    "isMainColor": true,
     "m_ColorMode": 1
 }
 
@@ -1199,7 +1199,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1680.0,
+            "x": -1540.0,
             "y": -100.0,
             "width": 0.0,
             "height": 0.0
@@ -1318,7 +1318,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1480.0,
+            "x": -1180.0,
             "y": -20.0,
             "width": 0.0,
             "height": 0.0
@@ -1490,7 +1490,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1280.0,
+            "x": -820.0,
             "y": -100.0,
             "width": 0.0,
             "height": 0.0
@@ -1558,8 +1558,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1280.0,
-            "y": 160.0,
+            "x": -820.0,
+            "y": 309.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1609,8 +1609,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1280.0,
-            "y": 220.0,
+            "x": -820.0,
+            "y": 379.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1789,8 +1789,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1080.0,
-            "y": 260.0,
+            "x": -460.0,
+            "y": 419.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1919,7 +1919,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -850.0,
+            "x": -100.0,
             "y": -160.0,
             "width": 0.0,
             "height": 0.0
@@ -2066,8 +2066,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -850.0,
-            "y": 120.0,
+            "x": -100.0,
+            "y": 221.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2198,7 +2198,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -580.0,
+            "x": 320.0,
             "y": -40.0,
             "width": 0.0,
             "height": 0.0
@@ -2289,7 +2289,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -400.0,
+            "x": 680.0,
             "y": -40.0,
             "width": 0.0,
             "height": 0.0
@@ -2353,7 +2353,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1900.0,
-            "y": 500.0,
+            "y": 659.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2462,8 +2462,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1700.0,
-            "y": 500.0,
+            "x": -1540.0,
+            "y": 659.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2554,8 +2554,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1500.0,
-            "y": 500.0,
+            "x": -1180.0,
+            "y": 659.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2664,8 +2664,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1320.0,
-            "y": 500.0,
+            "x": -820.0,
+            "y": 659.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2804,8 +2804,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1120.0,
-            "y": 500.0,
+            "x": -460.0,
+            "y": 752.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -2932,8 +2932,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -900.0,
-            "y": 500.0,
+            "x": -100.0,
+            "y": 752.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -3123,8 +3123,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -700.0,
-            "y": 500.0,
+            "x": 320.0,
+            "y": 752.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -3244,8 +3244,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -900.0,
-            "y": 760.0,
+            "x": -100.0,
+            "y": 1133.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -3334,8 +3334,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -700.0,
-            "y": 760.0,
+            "x": 320.0,
+            "y": 1133.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -3389,8 +3389,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -400.0,
-            "y": 120.0,
+            "x": 680.0,
+            "y": 269.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -3569,7 +3569,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -220.0,
+            "x": 1040.0,
             "y": 0.0,
             "width": 0.0,
             "height": 0.0
@@ -3756,8 +3756,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -220.0,
-            "y": 300.0,
+            "x": 1040.0,
+            "y": 459.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -3943,8 +3943,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -40.0,
-            "y": 120.0,
+            "x": 1400.0,
+            "y": 269.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -4011,7 +4011,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -220.0,
+            "x": 1040.0,
             "y": -160.0,
             "width": 0.0,
             "height": 0.0
@@ -4040,7 +4040,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "7038e1b85a0f426a826521a69af406ab",
     "m_Title": "UV en el mundo",
-    "m_Content": "Uso la posici\u00f3n en el mundo en vez de los UV del cubo: X = Z del mundo (eje del viento) e Y = altura + X del mundo. As\u00ed las rayas siempre van paralelas a la fuerza real del viento, en cualquier cara de la caja.",
+    "m_Content": "En vez de los UV del cubo uso la posici\u00f3n en el mundo: X = Z del mundo (eje del viento), Y = altura + X del mundo. As\u00ed las rayas van paralelas a la fuerza real del viento en todas las caras.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -4060,12 +4060,12 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "a7ed062e7ebd4443bb67267be19b9add",
     "m_Title": "Rayas de viento",
-    "m_Content": "Mismo Subgraph SG_RayasViento usado dos veces: una capa larga (Estiramiento 0.04, 0.25) y otra m\u00e1s fina y 1.4 veces m\u00e1s r\u00e1pida (0.03, 0.5).\nCon Velocidad 0.6 y Estiramiento 0.04 las rayas avanzan 0.6 / 0.04 = 15 m/s, como las part\u00edculas.",
+    "m_Content": "SG_RayasViento dos veces: una capa larga (Estiramiento 0.04, 0.25) y otra m\u00e1s fina y 1.4 veces m\u00e1s r\u00e1pida (0.03, 0.5). Velocidad 0.6 / 0.04 = 15 m/s, igual que las part\u00edculas del viento.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
-        "x": -900.0,
+        "x": -100.0,
         "y": -400.0,
         "width": 600.0,
         "height": 140.0
@@ -4080,13 +4080,13 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "528029d6ff824f57892f0307639c61c3",
     "m_Title": "Bordes suaves",
-    "m_Content": "0.5 - |UV - 0.5| es la distancia al borde de cada cara. Smoothstep(0, 0.25) la vuelve 0 en el borde y 1 hacia el centro; X x Y combina los dos ejes. As\u00ed no se ven las aristas del volumen.",
+    "m_Content": "0.5 - |UV - 0.5| es la distancia al borde de cada cara. Smoothstep(0, 0.25) en X por Y esconde las aristas del volumen.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
         "x": -1950.0,
-        "y": 640.0,
+        "y": 992.0,
         "width": 620.0,
         "height": 120.0
     },
@@ -4100,13 +4100,13 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "1aa515ef23b946a385f8635e43191b46",
     "m_Title": "Fresnel",
-    "m_Content": "Fresnel(Power 1.5) vale 1 cuando la cara se ve de canto. One Minus la apaga en esos \u00e1ngulos.",
+    "m_Content": "One Minus del Fresnel (Power 1.5): apaga las caras que se ven de canto.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
-        "x": -900.0,
-        "y": 900.0,
+        "x": -100.0,
+        "y": 1490.0,
         "width": 420.0,
         "height": 90.0
     },
@@ -4120,12 +4120,12 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "1055c563b9604900ba9451a17fbf2981",
     "m_Title": "Transparencia",
-    "m_Content": "Alpha final = rayas x Opacidad x bordes x (1 - Fresnel). Unlit transparente, sin ZWrite y con las dos caras, para que se vea tambi\u00e9n desde adentro de la zona. El script CorrienteViento baja Opacidad a 0 cuando el viento se apaga.",
+    "m_Content": "Alpha = rayas x Opacidad x bordes x (1 - Fresnel). Unlit transparente, sin ZWrite y con las dos caras, para verlo tambi\u00e9n desde adentro. CorrienteViento baja Opacidad a 0 cuando el viento se apaga.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
-        "x": -260.0,
+        "x": 1000.0,
         "y": -360.0,
         "width": 560.0,
         "height": 130.0

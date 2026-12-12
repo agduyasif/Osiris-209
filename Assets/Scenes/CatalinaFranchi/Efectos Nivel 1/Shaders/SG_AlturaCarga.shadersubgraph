@@ -259,15 +259,15 @@
     ],
     "m_VertexContext": {
         "m_Position": {
-            "x": 0.0,
-            "y": 0.0
+            "x": 1350.0,
+            "y": -330.0
         },
         "m_Blocks": []
     },
     "m_FragmentContext": {
         "m_Position": {
-            "x": 0.0,
-            "y": 300.0
+            "x": 1350.0,
+            "y": -80.0
         },
         "m_Blocks": []
     },
@@ -531,7 +531,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1200.0,
-            "y": -100.0,
+            "y": -90.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -582,7 +582,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1200.0,
-            "y": -40.0,
+            "y": -20.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -713,7 +713,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -980.0,
+            "x": -860.0,
             "y": -120.0,
             "width": 0.0,
             "height": 0.0
@@ -771,7 +771,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1200.0,
-            "y": 200.0,
+            "y": 220.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -822,7 +822,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1200.0,
-            "y": 280.0,
+            "y": 300.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -929,8 +929,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -980.0,
-            "y": 260.0,
+            "x": -860.0,
+            "y": 280.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1116,8 +1116,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -780.0,
-            "y": 220.0,
+            "x": -500.0,
+            "y": 240.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1231,8 +1231,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -580.0,
-            "y": 300.0,
+            "x": -140.0,
+            "y": 320.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1371,8 +1371,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -380.0,
-            "y": 60.0,
+            "x": 220.0,
+            "y": 80.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1463,8 +1463,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -180.0,
-            "y": 60.0,
+            "x": 580.0,
+            "y": 80.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1518,8 +1518,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 40.0,
-            "y": 60.0,
+            "x": 940.0,
+            "y": 80.0,
             "width": 0.0,
             "height": 0.0
         }
@@ -1545,7 +1545,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "e446b891e3904ed5a51c88e4739f5242",
     "m_Title": "Altura normalizada",
-    "m_Content": "Inverse Lerp(AlturaMin, AlturaMax, Altura) pasa la altura del pixel a un valor de 0 (base de la torreta) a 1 (punta).",
+    "m_Content": "Inverse Lerp(AlturaMin, AlturaMax, Altura) da 0 en la base de la torreta y 1 en la punta.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -1565,13 +1565,13 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "6f60317615db47deafd5b86f218b52ee",
     "m_Title": "Frente de calor",
-    "m_Content": "Frente = Carga x (1 + AnchoFrente). Se multiplica por (1 + ancho) para que con Carga = 1 el frente pase la punta y quede todo cubierto.\nSmoothstep(Frente - Ancho, Frente, altura) es 0 debajo del frente y 1 arriba; One Minus lo invierte: lo de abajo brilla y el borde del frente queda suave.\nCon Carga = 0 no brilla nada.",
+    "m_Content": "Frente = Carga x (1 + AnchoFrente), para que con Carga = 1 pase la punta. Smoothstep(Frente - AnchoFrente, Frente, altura) + One Minus: brilla todo lo que est\u00e1 debajo del frente, con el borde suave. Con Carga = 0 no brilla nada.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
         "serializedVersion": "2",
-        "x": -820.0,
-        "y": 420.0,
+        "x": -540.0,
+        "y": 653.0,
         "width": 620.0,
         "height": 150.0
     },
