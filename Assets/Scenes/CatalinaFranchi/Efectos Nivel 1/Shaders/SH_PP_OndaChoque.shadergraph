@@ -2231,7 +2231,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "376cfe346bee49c184f308aa54376253",
     "m_Title": "UV de pantalla",
-    "m_Content": "Screen Position (Default) da la posici\u00f3n del pixel en la pantalla de 0 a 1. Split + Combine se quedan con X e Y (un Vector2).",
+    "m_Content": "Screen Position (Default): la posici\u00f3n del p\u00edxel en la pantalla, de 0 a 1. Split + Combine se quedan con X e Y.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -2251,7 +2251,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "790a3289739343909f02341e2b882114",
     "m_Title": "Subgraph SG_AnilloOnda",
-    "m_Content": "Calcula la banda del anillo (1 sobre el anillo, 0 lejos) y la direcci\u00f3n desde el Centro, con la distancia corregida por el aspecto de la pantalla.",
+    "m_Content": "Devuelve la banda del anillo (1 sobre el anillo, 0 lejos) y la direcci\u00f3n desde el Centro.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -2271,7 +2271,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "711d71027ee84baabfdf3792381450db",
     "m_Title": "Desplazamiento",
-    "m_Content": "Direcci\u00f3n x Banda x Fuerza x Intensidad. Fuera del anillo la Banda es 0 y no se mueve nada. Con Intensidad = 0 (valor de reposo) el efecto est\u00e1 apagado aunque el pase est\u00e9 siempre activo.",
+    "m_Content": "Direcci\u00f3n x Banda x Fuerza x Intensidad. Con Intensidad = 0 (reposo) no se mueve nada, aunque el pase est\u00e9 siempre activo.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -2291,7 +2291,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "dda45823c7454ae595209214d08dcbf4",
     "m_Title": "Distorsi\u00f3n",
-    "m_Content": "UV final = UV - desplazamiento. URP Sample Buffer (Blit Source) lee la imagen ya renderizada en esa UV corrida: en el anillo cada pixel muestra lo que hay un poco m\u00e1s cerca del centro, y la imagen parece empujada hacia afuera.",
+    "m_Content": "URP Sample Buffer (Blit Source) lee la imagen ya renderizada en UV - desplazamiento: en el anillo cada p\u00edxel muestra lo que hay un poco m\u00e1s cerca del centro y la imagen parece empujada hacia afuera.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -2311,7 +2311,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "e00374c31f9e44e1a145a105d1ac05bd",
     "m_Title": "C\u00f3mo se usa",
-    "m_Content": "Full Screen Pass Renderer Feature en PC_Renderer, After Rendering Post Processing, igual que SH_Oscuridad. El script OndaChoque pone Centro (Camera.WorldToViewportPoint), anima Radio 0 -> 1.2 e Intensidad 1 -> 0 en 0.8 s, y vuelve a 0 en Awake/OnDisable.",
+    "m_Content": "Full Screen Pass en PC_Renderer, After Rendering Post Processing. OndaChoque.cs pone Centro (WorldToViewportPoint) y anima Radio 0 -> 1.2 e Intensidad 1 -> 0 en 0.8 s. En Awake/OnDisable vuelve a 0.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {

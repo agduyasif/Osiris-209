@@ -34,44 +34,44 @@ MonoBehaviour:
       id: 0
       isStickyNote: 0
   stickyNoteInfos:
-  - title: Spawn
+  - title: 'Aparición (Spawn)'
     position:
       serializedVersion: 2
       x: 760
       y: 354
       width: 420
       height: 170
-    contents: 'Una sola ráfaga de 100 partículas (Burst, Count 100) y nada más: Loop Count 1, Loop Duration 1 s. El asset no tiene evento inicial, así que no arranca al dar Play: lo dispara ExplosionPared con SendEvent("OnPlay") cuando la bomba rompe la pared.'
+    contents: 'Una sola ráfaga: Burst de 100, Loop Count 1, Loop Duration 1 s. No tiene evento inicial, así que no arranca con Play: la dispara ExplosionPared con SendEvent("OnPlay") cuando la bomba rompe la pared.'
     theme: Classic
     textSize: Medium
-  - title: Initialize
+  - title: 'Inicio (Initialize)'
     position:
       serializedVersion: 2
       x: 760
       y: 800
       width: 420
       height: 230
-    contents: 'Capacity 100. Bounds Manual de 50x50x50 (no se corta al salir de cámara). Lifetime aleatorio entre 1 y 2.5 s y tamaño aleatorio entre 0.3 y 0.9. Nacen dentro de una esfera chica (radio 1, la pared mide 12 m de alto) y salen hacia afuera a 4-10 m/s; Direction Blend 0.25 las inclina un poco hacia arriba.'
+    contents: 'Capacity 100. Bounds Manual de 50x50x50 para que no se corte al salir de cámara. Vida 1 a 2.5 s, tamaño 0.3 a 0.9. Nacen en una esfera de radio 1 y salen a 4-10 m/s; Direction Blend 0.25 las inclina hacia (0, 1, 0), o sea hacia arriba.'
     theme: Classic
     textSize: Medium
-  - title: Update
+  - title: 'Cada frame (Update)'
     position:
       serializedVersion: 2
       x: 760
       y: 1535
       width: 420
       height: 200
-    contents: 'Gravity (-9.81) hace caer los escombros, Drag 1.2 los frena en el aire y Turbulence (intensidad 0.8, frecuencia 1.5) les da un movimiento suave de polvo en remolinos.'
+    contents: 'Gravity -9.81 hace caer los escombros, Drag 1.2 los frena en el aire y Turbulence (intensidad 0.8, frecuencia 1.5) les da remolinos de polvo.'
     theme: Classic
     textSize: Medium
-  - title: Output
+  - title: 'Dibujo (Output)'
     position:
       serializedVersion: 2
       x: 760
       y: 1885
       width: 420
       height: 220
-    contents: 'Quad URP con blending Alpha. Color over Life: naranja (fuego del impacto) que pasa a marrón y termina gris oscuro (polvo). Alpha baja de 1 a 0 al final. Size over Life multiplica el tamaño aleatorio: crece rápido y después se achica.'
+    contents: 'Quad URP con blending Alpha. Color: naranja -> marrón (0.25) -> gris oscuro (0.6). Alpha: 1 -> 0.8 (a la mitad) -> 0. Tamaño: 0.6 -> 1 (a 0.2) -> 0.35 del tamaño inicial.'
     theme: Classic
     textSize: Medium
   categories: []

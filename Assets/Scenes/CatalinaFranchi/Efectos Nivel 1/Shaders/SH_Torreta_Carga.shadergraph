@@ -2199,7 +2199,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "4d68234603714c43bea03b46e36f38f5",
     "m_Title": "Aspecto original",
-    "m_Content": "ColorBase y Suavidad copian los materiales que tra\u00eda el modelo Rail Canon (cada pieza tiene su material con su color). Metallic 0, sin texturas.",
+    "m_Content": "ColorBase y Suavidad copian los materiales originales del Rail Canon (un material por pieza). Metallic 0, sin texturas.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -2219,7 +2219,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "f6e1844873ba4402bb0f2f136ffe6dbd",
     "m_Title": "Altura del objeto",
-    "m_Content": "Position en espacio Object -> Split -> G = altura (Y) del v\u00e9rtice dentro del modelo. Al ser espacio del objeto, el efecto sigue a la torreta aunque gire para apuntar.\nAlturaMin y AlturaMax los pone el script CargaTorreta con los bounds de las mallas.",
+    "m_Content": "Position en espacio Objeto, canal G: la altura del v\u00e9rtice dentro del modelo. Por ser espacio Objeto, el efecto sigue a la torreta cuando gira. AlturaMin y AlturaMax los calcula CargaTorreta con los bounds de las mallas.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -2239,7 +2239,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "6de72592edcb4bf1a2d05ad17c43376e",
     "m_Title": "Subgraph SG_AlturaCarga",
-    "m_Content": "Inverse Lerp + Smoothstep: el calor sube desde la base hacia la punta a medida que Carga va de 0 a 1. No usa Time ni Sine: lo mueve solo la Carga que manda el script.",
+    "m_Content": "El calor sube de la base a la punta cuando Carga va de 0 a 1. No usa Time: lo mueve solo la Carga que manda el script (timer de la torreta / 8 s).",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -2259,7 +2259,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "50f51c36fa8b4ceab1c7c06b61634ceb",
     "m_Title": "Emisi\u00f3n",
-    "m_Content": "M\u00e1scara x Carga x ColorCalor (HDR). Multiplicar tambi\u00e9n por Carga hace que el brillo crezca mientras sube, y al disparar (Carga = 0) se apaga de golpe.",
+    "m_Content": "M\u00e1scara x Carga x ColorCalor (HDR). Por multiplicar tambi\u00e9n por Carga, el brillo crece mientras carga y se apaga de golpe al disparar (Carga vuelve a 0).",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {

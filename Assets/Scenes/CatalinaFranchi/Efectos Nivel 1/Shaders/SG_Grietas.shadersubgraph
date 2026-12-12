@@ -1770,7 +1770,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "9980ae5d74014c79a1ad993965d1c8df",
     "m_Title": "L\u00edneas de grieta",
-    "m_Content": "Gradient Noise da valores de 0 a 1. Le resto 0.5 y tomo el valor absoluto: queda cerca de 0 solo donde el ruido cruza 0.5, y eso forma l\u00edneas onduladas.\nSmoothstep(0, 0.04) + One Minus lo convierte en l\u00edneas finas: 1 en la grieta y 0 afuera.",
+    "m_Content": "|Gradient Noise - 0.5| queda cerca de 0 solo donde el ruido cruza 0.5: eso dibuja l\u00edneas onduladas. Smoothstep(0, 0.04) + One Minus las deja finas (1 en la grieta, 0 afuera).",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -1790,7 +1790,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "477e7ad8cb594e2b8b12d77612e8c13f",
     "m_Title": "Avance con Da\u00f1o",
-    "m_Content": "Voronoi da la distancia al punto m\u00e1s cercano de cada celda (0 en el centro).\nStep(Edge = Voronoi, In = Da\u00f1o) vale 1 donde Da\u00f1o >= Voronoi: las grietas nacen en el centro de las celdas y se extienden al subir Da\u00f1o.\nCon Da\u00f1o = 0 no hay grietas.",
+    "m_Content": "Voronoi da la distancia al centro de cada celda. Step(Edge = Voronoi, In = Da\u00f1o) vale 1 donde Da\u00f1o >= Voronoi: las grietas nacen en los centros y se extienden al subir Da\u00f1o.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -1810,7 +1810,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "65e3b5c0beb64d2cb75fcb03755b7f04",
     "m_Title": "Salida",
-    "m_Content": "Grietas = l\u00ednea x m\u00e1scara x Da\u00f1o.\nMultiplicar otra vez por Da\u00f1o hace que el brillo tambi\u00e9n suba con el da\u00f1o.",
+    "m_Content": "Grietas = l\u00edneas x m\u00e1scara x Da\u00f1o, as\u00ed el brillo tambi\u00e9n crece con el da\u00f1o. Con Da\u00f1o = 0 no hay grietas.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {

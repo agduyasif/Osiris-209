@@ -5536,7 +5536,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "ad4f6f29545440cda45b517364c95a7f",
     "m_Title": "Color de roca",
-    "m_Content": "Mismo aspecto que la pared original: la textura de roca proyectada en triplanar (espacio mundo, no depende de los UV del modelo) mezcla ColorOscuro y ColorBase con un Lerp.\nNormal From Height usa la misma textura como relieve (fuerza 0.02).",
+    "m_Content": "Triplanar en espacio mundo: proyecta la textura desde los 3 ejes y no depende de los UV del modelo. Normal From Height (fuerza 0.02) usa la misma textura como relieve.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -5556,7 +5556,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "b13a16f2ed414ac1a0b8171d90dcd5f9",
     "m_Title": "Musgo (como el original)",
-    "m_Content": "Dot(Normal, (0,1,0)) mide cu\u00e1nto mira la cara hacia arriba (producto escalar). Remap de la altura en el mundo (0 a 6 m) a 0-1.\nColorMusgo x ruido x (arriba x altura) se mezcla con la roca seg\u00fan la altura.",
+    "m_Content": "Dot(Normal, (0, 1, 0)) mide cu\u00e1nto mira la cara hacia arriba. La altura en el mundo (0 a 6 m) se pasa a 0-1. Musgo = ColorMusgo x ruido (escala 500) x arriba x altura.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -5576,7 +5576,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "8fb5270c01d545e89eed69fa0ba1ad4f",
     "m_Title": "Grietas",
-    "m_Content": "Subgraph SG_Grietas. UV = Position en espacio Objeto (al entrar en un Vector2 se usan X e Y, la cara grande de la pared).\nCon Da\u00f1o = 0 no hay grietas; al subir a 1 aparecen l\u00edneas que brillan.",
+    "m_Content": "Subgraph SG_Grietas con Position en espacio Objeto: X e Y son la cara grande de la pared, y las grietas acompa\u00f1an a la pared si se mueve.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -5596,7 +5596,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "2078cb82be634c63a37dec57d8f1f166",
     "m_Title": "Disoluci\u00f3n",
-    "m_Content": "Otro Gradient Noise (escala x 2.3 para que no coincida con las grietas) va al Alpha.\nURP descarta el p\u00edxel si Alpha < Alpha Clip Threshold (= Disolver). Al subir Disolver de 0 a 1, la pared desaparece en manchas.",
+    "m_Content": "Otro Gradient Noise (escala x 2.3, para que no coincida con las grietas) va al Alpha, y Disolver al Alpha Clip Threshold. Al subir Disolver de 0 a 1 la pared se corta en manchas.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -5616,7 +5616,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "9218c0382dc44bb4ba69b2fcf3b3cdbf",
     "m_Title": "Borde brillante",
-    "m_Content": "Step(Edge = ruido, In = Disolver x (1 + AnchoBorde)) vale 1 en la franja de p\u00edxeles que todav\u00eda no se cortaron pero est\u00e1n cerca del umbral.\nCon Disolver = 0, la franja no existe.",
+    "m_Content": "Step(Edge = ruido, In = Disolver x (1 + AnchoBorde)) marca la franja que todav\u00eda no se cort\u00f3 pero est\u00e1 cerca del umbral. Con Disolver = 0 no hay franja.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -5636,7 +5636,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "bb5b6e5ae1e44bbc9fab3deee61a3d1c",
     "m_Title": "Emisi\u00f3n",
-    "m_Content": "Grietas + borde, limitado a 0-1 con Saturate y multiplicado por ColorGrieta (HDR): es el brillo naranja que se ve de noche.",
+    "m_Content": "(Grietas + borde) con Saturate, x ColorGrieta (HDR 4 / 1.3 / 0.25): es el brillo naranja que se ve de noche.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {

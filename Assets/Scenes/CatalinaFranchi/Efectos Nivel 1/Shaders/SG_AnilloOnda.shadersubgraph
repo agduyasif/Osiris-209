@@ -2031,7 +2031,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "d29078d4285a48feb9715696e3bb7ffd",
     "m_Title": "Distancia corregida",
-    "m_Content": "d = UV - Centro. La pantalla es m\u00e1s ancha que alta, as\u00ed que multiplico X por Width / Height (nodo Screen). As\u00ed Length(d) da la misma distancia en todas las direcciones y el anillo es un c\u00edrculo.",
+    "m_Content": "La pantalla es m\u00e1s ancha que alta: multiplico la X de (UV - Centro) por Width / Height (nodo Screen). As\u00ed el anillo es un c\u00edrculo y no un \u00f3valo.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -2051,7 +2051,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "046e14ea1c4f4b998b2ee638c3ec6ed0",
     "m_Title": "Banda del anillo",
-    "m_Content": "|distancia - Radio| es 0 justo sobre el anillo. Smoothstep(0, Grosor) + One Minus lo vuelven 1 en el anillo y 0 a m\u00e1s de Grosor de distancia: una banda suave.",
+    "m_Content": "|distancia - Radio| es 0 sobre el anillo. Smoothstep(0, Grosor) + One Minus: 1 en el anillo y 0 a m\u00e1s de Grosor de distancia.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
@@ -2071,7 +2071,7 @@
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "69000dc233e94391920d2e7da1ec09d7",
     "m_Title": "Direcci\u00f3n",
-    "m_Content": "Normalize(UV - Centro): hacia d\u00f3nde empujar cada pixel (siempre hacia afuera del centro).",
+    "m_Content": "Normalize(UV - Centro): hacia d\u00f3nde empujar cada p\u00edxel, siempre hacia afuera del centro.",
     "m_TextSize": 0,
     "m_Theme": 0,
     "m_Position": {
